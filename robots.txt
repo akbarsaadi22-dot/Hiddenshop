@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://akbarsaadi22-dot.github.io/sitemap.xml
